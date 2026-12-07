@@ -6,5 +6,5 @@ Welcome to Haneul Labs. We build modern, high-performance utility and media appl
 
 ## Support & Legal
 - For support inquiries, contact us at: haneullabs.dev@gmail.com
-- [Privacy Policy](https://haneullabsdev.github.io/privacy.html) *(keep your existing Privacy Policy link here)*
+- [Privacy Policy](https://haneullabsdev.github.io/privacy.html)
 - [Terms of Service](https://haneullabsdev.github.io/terms.html)

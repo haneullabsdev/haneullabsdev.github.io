@@ -1,0 +1,49 @@
+@font-face { font-family: Inter; src: url(fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "DT Getai"; src: url(fonts/dt-getai-black.woff2) format("woff2"); font-weight: 900; font-display: swap; }
+
+/* Dark by default, with the app's own colours. Legal pages add .paper. */
+:root { --bg: #0A0A0D; --card: #18181D; --line: rgba(255, 255, 255, .12); --head: #EDEDF0; --text: #BDBDC6; --small: #9E9EA8; --link: #EBCB8B; }
+.paper { --bg: #FAFAF8; --card: #FFFFFF; --line: #E4E3DE; --head: #0A0A0D; --text: #36363E; --small: #5C5C66; --link: #7A5A14; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 16px/1.65 Inter, system-ui, sans-serif; }
+h1, h2, h3 { color: var(--head); }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+
+.bar { background: #0A0A0D; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+.bar > div, .foot > div, main { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.bar > div { min-height: 64px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+.logo { display: inline-flex; align-items: center; min-height: 48px; color: #EDEDF0; }
+.logo img { display: block; height: 22px; width: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+nav a { display: inline-flex; align-items: center; min-height: 48px; color: #BDBDC6; text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: #EDEDF0; }
+
+main { flex: 1; }
+.hero { padding: 88px 0 72px; }
+.hero h1 { margin: 0 0 20px; max-width: 14ch; font: 900 clamp(2.5rem, 8vw, 4.75rem)/1.04 "DT Getai", Inter, sans-serif; letter-spacing: -.03em; }
+.hero p { margin: 0 0 28px; max-width: 46ch; font-size: 1.125rem; }
+.soon { display: inline-block; padding: 12px 20px; border: 1px solid var(--line); border-radius: 99px; color: var(--head); font-weight: 600; }
+.features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 88px; padding: 0; list-style: none; }
+.features li { padding: 24px; border-radius: 12px; background: var(--card); }
+.features h2 { margin: 0 0 8px; font-size: 1.0625rem; }
+.features p { margin: 0; font-size: .9375rem; }
+@media (max-width: 1000px) { .features { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .hero { padding: 56px 0 48px; } .features { grid-template-columns: 1fr; margin-bottom: 56px; } }
+
+.legal main { max-width: 780px; padding-top: 40px; padding-bottom: 56px; }
+.legal h1 { margin: 0 0 12px; font: 900 2.25rem/1.1 "DT Getai", Inter, sans-serif; letter-spacing: -.03em; }
+.legal h2 { margin: 36px 0 8px; font-size: 1.1875rem; line-height: 1.35; }
+.legal ul { padding-left: 20px; }
+.legal li { margin-bottom: 6px; }
+.meta { margin-bottom: 28px; color: var(--small); font-size: .9375rem; }
+
+.foot { border-top: 1px solid var(--line); color: var(--small); font-size: .875rem; }
+.foot > div { padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+.foot .logo img { height: 16px; }
+.foot nav a { color: var(--small); }
+.foot nav a:hover { color: var(--head); }
+
+@media print { .bar, .foot nav { display: none; } }
